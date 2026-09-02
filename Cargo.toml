@@ -35,21 +35,21 @@ story = { path = "crates/story" }
 
 gpui = {
   git = "https://github.com/thatwhichisdev/zed",
-  rev = "d1bbe629307928b7eb8d996e7f1b7cb1f0c37d5c"
+  rev = "3c0656db8f7fd19f1d7422db7eeafd3b8d491d52"
 }
 gpui_platform = {
   git = "https://github.com/thatwhichisdev/zed",
-  rev = "d1bbe629307928b7eb8d996e7f1b7cb1f0c37d5c",
+  rev = "3c0656db8f7fd19f1d7422db7eeafd3b8d491d52",
   features = ["font-kit", "runtime_shaders", "wayland", "x11"]
 }
 
 gpui_macros = {
   git = "https://github.com/thatwhichisdev/zed",
-  rev = "d1bbe629307928b7eb8d996e7f1b7cb1f0c37d5c"
+  rev = "3c0656db8f7fd19f1d7422db7eeafd3b8d491d52"
 }
 gpui_web = {
   git = "https://github.com/thatwhichisdev/zed",
-  rev = "d1bbe629307928b7eb8d996e7f1b7cb1f0c37d5c"
+  rev = "3c0656db8f7fd19f1d7422db7eeafd3b8d491d52"
 }
 reqwest = {
   package = "zed-reqwest",
@@ -69,7 +69,7 @@ reqwest = {
 }
 reqwest_client = {
   git = "https://github.com/thatwhichisdev/zed",
-  rev = "d1bbe629307928b7eb8d996e7f1b7cb1f0c37d5c"
+  rev = "3c0656db8f7fd19f1d7422db7eeafd3b8d491d52"
 }
 sum-tree = { package = "zed-sum-tree", version = "0.2.0" }
 
